@@ -1,6 +1,8 @@
 # =====================================================================
 #  kr_stats.py  -  Reusable Statistics Helpers
 # =====================================================================
+def mean(data):
+    return sum(data) / len(data)
 def median(data):
     data = sorted(data)
     n = len(data)
