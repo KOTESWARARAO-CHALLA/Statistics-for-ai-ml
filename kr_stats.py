@@ -10,3 +10,9 @@ def median(data):
     if n % 2 == 0:
         return (data[mid - 1] + data[mid]) / 2
     return data[mid]
+def mode(data):
+    counts = {}
+    for x in data:
+        counts[x] = counts.get(x, 0) + 1
+    highest = max(counts.values())
+    return [k for k, v in counts.items() if v == highest]
